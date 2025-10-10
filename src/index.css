@@ -1,1 +1,38 @@
 @import "tailwindcss";
+
+/* Markdown Styling */
+.markdown-content h1 {
+  @apply text-3xl font-bold text-blue-950 mt-8 mb-4 border-b-4 border-blue-400 pb-3;
+}
+
+.markdown-content h2 {
+  @apply text-2xl font-bold text-blue-900 mt-8 mb-4 border-b-2 border-blue-300 pb-2;
+}
+
+.markdown-content h3 {
+  @apply text-xl font-bold text-blue-800 mt-6 mb-3 border-b-2 border-blue-200 pb-2;
+}
+
+.markdown-content p {
+  @apply mb-3 text-gray-700 leading-relaxed;
+}
+
+.markdown-content code {
+  @apply bg-gray-100 px-1 py-0.5 rounded text-sm font-mono text-red-600;
+}
+
+.markdown-content pre code {
+  @apply block bg-gray-900 text-green-400 p-3 rounded-lg font-mono text-sm overflow-x-auto;
+}
+
+.markdown-content ul {
+  @apply list-disc list-inside mb-4 space-y-1 text-gray-700;
+}
+
+.markdown-content li {
+  @apply ml-4;
+}
+
+.markdown-content strong {
+  @apply font-bold text-gray-900;
+}
